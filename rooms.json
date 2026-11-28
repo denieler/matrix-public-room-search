@@ -14638,6 +14638,19 @@
         "aliases": ""
     },
     {
+        "id": 2292,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
+        "name": "matrix / element",
+        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
+        "num_joined_members": 755,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
+        "canonical_alias": "#matrix:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 1068,
         "server": "matrix-federation.matrix.org",
         "room_id": "!FYTcAkGTQezaoIYSii:privacytools.io",
@@ -14700,19 +14713,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/zPsJeQIRnIFmFCefOoyyTliC",
         "canonical_alias": "#cprogramming:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2292,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
-        "name": "matrix / element",
-        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
-        "num_joined_members": 753,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
-        "canonical_alias": "#matrix:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -30303,6 +30303,19 @@
         "aliases": ""
     },
     {
+        "id": 2300,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!gDVyDhbRbkXwXOuxUL:gemeinsam.jetzt",
+        "name": "graz.social",
+        "topic": "Diskussionen Rund https://info.graz.social",
+        "num_joined_members": 40,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://gemeinsam.jetzt/dijuzeBJAUWfWNQssxveFvND",
+        "canonical_alias": "#graz.social:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2392,
         "server": "matrix.trom.tf",
         "room_id": "!jsqOiaOWsuKMHeyzOL:matrix.trom.tf",
@@ -30472,19 +30485,6 @@
         "aliases": ""
     },
     {
-        "id": 2300,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!gDVyDhbRbkXwXOuxUL:gemeinsam.jetzt",
-        "name": "graz.social",
-        "topic": "Diskussionen Rund https://info.graz.social",
-        "num_joined_members": 39,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://gemeinsam.jetzt/dijuzeBJAUWfWNQssxveFvND",
-        "canonical_alias": "#graz.social:gemeinsam.jetzt",
-        "aliases": ""
-    },
-    {
         "id": 2603,
         "server": "nope.chat",
         "room_id": "!CLnxcznixTxoVLFlJX:nakama.tv",
@@ -30625,6 +30625,19 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#un0rick:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 2298,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!hxzEzZXGZBURLofjvt:gemeinsam.jetzt",
+        "name": "GJ",
+        "topic": "Alles rund um gemeinsam.jetzt",
+        "num_joined_members": 38,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/QblasfnDaXadfwrCtjTOxXDM",
+        "canonical_alias": "#sgj:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -30781,19 +30794,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/mnCCGJKQEkZWYHaBRCiuVKRr",
         "canonical_alias": null,
-        "aliases": ""
-    },
-    {
-        "id": 2298,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!hxzEzZXGZBURLofjvt:gemeinsam.jetzt",
-        "name": "GJ",
-        "topic": "Alles rund um gemeinsam.jetzt",
-        "num_joined_members": 37,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/QblasfnDaXadfwrCtjTOxXDM",
-        "canonical_alias": "#sgj:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -31135,6 +31135,19 @@
         "aliases": ""
     },
     {
+        "id": 2299,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
+        "name": "Foodkoop KrautKOOPf",
+        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
+        "num_joined_members": 34,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
+        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2605,
         "server": "nope.chat",
         "room_id": "!UwgxWtfxflYbGWZNhl:matrix.cocamserverguild.com",
@@ -31314,19 +31327,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/EeqPHspjGJBicGDFYsfNOPSE",
         "canonical_alias": "#meshtastic_germany:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2299,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
-        "name": "Foodkoop KrautKOOPf",
-        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
-        "num_joined_members": 33,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
-        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -33514,6 +33514,19 @@
         "aliases": ""
     },
     {
+        "id": 2302,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!zbIvzpHBAVCTFskQne:gemeinsam.jetzt",
+        "name": "Fahrradeln in Graz ",
+        "topic": "Alles rund um Radfahren in Graz! Gutes und Schlechtes, Altes und Neues, Kreatives und Bodenständiges, Gemütliches und Sportliches, Projekte und Ideen, Zusammen Ausfahren,... ",
+        "num_joined_members": 24,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/KGeShcvPlTjviPspByrQDghF",
+        "canonical_alias": null,
+        "aliases": ""
+    },
+    {
         "id": 2468,
         "server": "riot.firechicken.net",
         "room_id": "!NlzqVNFDGTIHpIBJeZ:riot.firechicken.net",
@@ -33823,19 +33836,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://gnulinux.club/YtjHsSABGxrOXYMbNPjChFby",
         "canonical_alias": "#hackingclub:gnulinux.club",
-        "aliases": ""
-    },
-    {
-        "id": 2302,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!zbIvzpHBAVCTFskQne:gemeinsam.jetzt",
-        "name": "Fahrradeln in Graz ",
-        "topic": "Alles rund um Radfahren in Graz! Gutes und Schlechtes, Altes und Neues, Kreatives und Bodenständiges, Gemütliches und Sportliches, Projekte und Ideen, Zusammen Ausfahren,... ",
-        "num_joined_members": 23,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/KGeShcvPlTjviPspByrQDghF",
-        "canonical_alias": null,
         "aliases": ""
     },
     {
@@ -34268,6 +34268,19 @@
         "aliases": ""
     },
     {
+        "id": 2305,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!tKMtBXThDMlPIJGgXu:gemeinsam.jetzt",
+        "name": "Radio Helsinki",
+        "topic": null,
+        "num_joined_members": 22,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://gemeinsam.jetzt/vetGspUXcAViSWqphrHJZKHJ",
+        "canonical_alias": "#helsinki-feed:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2320,
         "server": "matrix.underworld.fr",
         "room_id": "!kRNaITvuXlHqxFodGI:matrix.underworld.fr",
@@ -34642,19 +34655,6 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#switchcraft:bark.lgbt",
-        "aliases": ""
-    },
-    {
-        "id": 2305,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!tKMtBXThDMlPIJGgXu:gemeinsam.jetzt",
-        "name": "Radio Helsinki",
-        "topic": null,
-        "num_joined_members": 21,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://gemeinsam.jetzt/vetGspUXcAViSWqphrHJZKHJ",
-        "canonical_alias": "#helsinki-feed:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -35448,6 +35448,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.rocks/OowOvbTLsFIabDVRBzNOidVp",
         "canonical_alias": "#TaylorSwift:matrix.rocks",
+        "aliases": ""
+    },
+    {
+        "id": 136840,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
+        "name": "CTG Commodore-Treffen Graz",
+        "topic": "CTG$4E=Sa.19.Dez.|17:00|spektral",
+        "num_joined_members": 20,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
+        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
@@ -39231,19 +39244,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#ebooks:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 136840,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
-        "name": "CTG Commodore-Treffen Graz",
-        "topic": "CTG$4E=Sa.19.Dez.|17:00|spektral",
-        "num_joined_members": 13,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
-        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
