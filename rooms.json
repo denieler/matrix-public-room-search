@@ -14391,6 +14391,19 @@
         "aliases": ""
     },
     {
+        "id": 2292,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
+        "name": "matrix / element",
+        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
+        "num_joined_members": 775,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
+        "canonical_alias": "#matrix:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 993,
         "server": "matrix-federation.matrix.org",
         "room_id": "!FXoxyfQGHIreYiGnPb:matrix.org",
@@ -14505,19 +14518,6 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#arrays-offtopic:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2292,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
-        "name": "matrix / element",
-        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
-        "num_joined_members": 763,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
-        "canonical_alias": "#matrix:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -26611,6 +26611,19 @@
         "aliases": ""
     },
     {
+        "id": 2295,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!KQjvvQVpMfbVDLJOVV:gemeinsam.jetzt",
+        "name": "spektral",
+        "topic": "Spektral Community",
+        "num_joined_members": 84,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/OdlEQOARsmHkpmPRXtxZzhcH",
+        "canonical_alias": "#spektral:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2387,
         "server": "matrix.fumitsu.club",
         "room_id": "!ixUpXsQNZeuslhRakY:fumitsu.club",
@@ -26647,19 +26660,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/cJgEhlMUlEbfINoXYhpNyxFK",
         "canonical_alias": "#lx_th27:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2295,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!KQjvvQVpMfbVDLJOVV:gemeinsam.jetzt",
-        "name": "spektral",
-        "topic": "Spektral Community",
-        "num_joined_members": 83,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/OdlEQOARsmHkpmPRXtxZzhcH",
-        "canonical_alias": "#spektral:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -30641,6 +30641,19 @@
         "aliases": ""
     },
     {
+        "id": 2297,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!WCCWjnQYeInXCoJQqb:gemeinsam.jetzt",
+        "name": "Solidarische Bezugsgruppen/ Solidary affinity groups",
+        "topic": null,
+        "num_joined_members": 38,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#solidarischebezugsgruppen:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 14907,
         "server": "matrix.jester-designs.com",
         "room_id": "!SkuslXRjGDiQdTGKdr:matrix.jester-designs.com",
@@ -30797,16 +30810,16 @@
         "aliases": ""
     },
     {
-        "id": 2297,
+        "id": 2299,
         "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!WCCWjnQYeInXCoJQqb:gemeinsam.jetzt",
-        "name": "Solidarische Bezugsgruppen/ Solidary affinity groups",
-        "topic": null,
+        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
+        "name": "Foodkoop KrautKOOPf",
+        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
         "num_joined_members": 37,
-        "world_readable": 0,
+        "world_readable": 1,
         "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#solidarischebezugsgruppen:gemeinsam.jetzt",
+        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
+        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -30937,19 +30950,6 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#computerhacking101:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2299,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
-        "name": "Foodkoop KrautKOOPf",
-        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
-        "num_joined_members": 36,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
-        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -31655,6 +31655,19 @@
         "aliases": ""
     },
     {
+        "id": 90499,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!mGDckUpoUpmrtPzALJ:gemeinsam.jetzt",
+        "name": "GLT",
+        "topic": "Grazer Linuxtage Space",
+        "num_joined_members": 31,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://gemeinsam.jetzt/kvaODxwpSuyUmlZpHecBbuof",
+        "canonical_alias": "#glt:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 107401,
         "server": "matrix.opulus.space",
         "room_id": "!AkPmgcjTSiNPidUVQQ:matrix.org",
@@ -31951,19 +31964,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.juggler.jp/PMKaEyErOzMFtaypIZZjHKDu",
         "canonical_alias": "#medium:matrix.juggler.jp",
-        "aliases": ""
-    },
-    {
-        "id": 90499,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!mGDckUpoUpmrtPzALJ:gemeinsam.jetzt",
-        "name": "GLT",
-        "topic": "Grazer Linuxtage Space",
-        "num_joined_members": 30,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://gemeinsam.jetzt/kvaODxwpSuyUmlZpHecBbuof",
-        "canonical_alias": "#glt:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -33137,6 +33137,19 @@
         "aliases": ""
     },
     {
+        "id": 2305,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!tKMtBXThDMlPIJGgXu:gemeinsam.jetzt",
+        "name": "Radio Helsinki",
+        "topic": null,
+        "num_joined_members": 25,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://gemeinsam.jetzt/vetGspUXcAViSWqphrHJZKHJ",
+        "canonical_alias": "#helsinki-feed:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2519,
         "server": "matrix.qoto.org",
         "room_id": "!IGosbPoYYNqSpozaqH:qoto.org",
@@ -33329,6 +33342,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/vqFMRqcRMyJIRdMvokHuUfWm",
         "canonical_alias": "#nvua_official:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 136840,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
+        "name": "CTG Commodore-Treffen Graz",
+        "topic": "CTG$4E=Sa.19.Dez.|17:00|spektral",
+        "num_joined_members": 25,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
+        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
@@ -33537,19 +33563,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://gemeinsam.jetzt/vFniQTmZktyMfRQirQzyeBJJ",
         "canonical_alias": "#falter-radio:gemeinsam.jetzt",
-        "aliases": ""
-    },
-    {
-        "id": 2305,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!tKMtBXThDMlPIJGgXu:gemeinsam.jetzt",
-        "name": "Radio Helsinki",
-        "topic": null,
-        "num_joined_members": 24,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://gemeinsam.jetzt/vetGspUXcAViSWqphrHJZKHJ",
-        "canonical_alias": "#helsinki-feed:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -34499,19 +34512,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.luanti.ru/AhtSCIuccDKRwgLJLjBWzbKd",
         "canonical_alias": "#chat_lsr:matrix.luanti.ru",
-        "aliases": ""
-    },
-    {
-        "id": 136840,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
-        "name": "CTG Commodore-Treffen Graz",
-        "topic": "CTG$4E=Sa.19.Dez.|17:00|spektral",
-        "num_joined_members": 22,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
-        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
@@ -36036,19 +36036,6 @@
         "aliases": ""
     },
     {
-        "id": 2306,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!XjxmqNtFzdxDoJdnJD:gemeinsam.jetzt",
-        "name": "Plausch-Sofa",
-        "topic": null,
-        "num_joined_members": 18,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#plausch:gemeinsam.jetzt",
-        "aliases": ""
-    },
-    {
         "id": 2323,
         "server": "matrix.underworld.fr",
         "room_id": "!MMgKHpRlRNnAnrHkxb:matrix.underworld.fr",
@@ -36959,6 +36946,19 @@
         "aliases": ""
     },
     {
+        "id": 2304,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!wexLUnLSYilXLjaSQV:gemeinsam.jetzt",
+        "name": "Styrrion - public",
+        "topic": "Themen rund um das Thema Regionalwährung/Komplementärwährung. Der Styrrion wird in der sog. \"Steirischen Bucht\" verwendet. Infos dazu auf der Website: https://www.styrrion.at ",
+        "num_joined_members": 16,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://gemeinsam.jetzt/eABNIHBNSPQXIaOkXiHUBqYI",
+        "canonical_alias": "#styrrion:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2338,
         "server": "matrix.muensterhack.de",
         "room_id": "!tnsKsawdlRVMDAHeOJ:matrix.muensterhack.de",
@@ -37450,19 +37450,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#power:bark.lgbt",
-        "aliases": ""
-    },
-    {
-        "id": 2304,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!wexLUnLSYilXLjaSQV:gemeinsam.jetzt",
-        "name": "Styrrion - public",
-        "topic": "Themen rund um das Thema Regionalwährung/Komplementärwährung. Der Styrrion wird in der sog. \"Steirischen Bucht\" verwendet. Infos dazu auf der Website: https://www.styrrion.at ",
-        "num_joined_members": 15,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://gemeinsam.jetzt/eABNIHBNSPQXIaOkXiHUBqYI",
-        "canonical_alias": "#styrrion:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -40040,6 +40027,19 @@
         "aliases": ""
     },
     {
+        "id": 111845,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!MpBjuZESIoTopMtNHH:gemeinsam.jetzt",
+        "name": "GrazWiki",
+        "topic": null,
+        "num_joined_members": 12,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/TqbabLDbywRddxVqVAwEMFfZ",
+        "canonical_alias": "#grazwiki:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 121871,
         "server": "matrix.grin.hu",
         "room_id": "!ar-iSgiDCNETZgzHdkkNdQ3gmZcKOqpEMOBzHy9WEM8",
@@ -40950,19 +40950,6 @@
         "aliases": ""
     },
     {
-        "id": 111845,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!MpBjuZESIoTopMtNHH:gemeinsam.jetzt",
-        "name": "GrazWiki",
-        "topic": null,
-        "num_joined_members": 11,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/TqbabLDbywRddxVqVAwEMFfZ",
-        "canonical_alias": "#grazwiki:gemeinsam.jetzt",
-        "aliases": ""
-    },
-    {
         "id": 115641,
         "server": "matrix.grin.hu",
         "room_id": "!scrFZhlmTwIBXpMZqq:grin.hu",
@@ -41233,6 +41220,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://bark.lgbt/d24b8a3c09672dd91eef79f33f06a84467e498d21777788501928968192",
         "canonical_alias": "#Andean-Mountain-Cat-Emotes:bark.lgbt",
+        "aliases": ""
+    },
+    {
+        "id": 2306,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!XjxmqNtFzdxDoJdnJD:gemeinsam.jetzt",
+        "name": "Plausch-Sofa",
+        "topic": null,
+        "num_joined_members": 10,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#plausch:gemeinsam.jetzt",
         "aliases": ""
     },
     {
