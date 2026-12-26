@@ -7722,6 +7722,19 @@
         "aliases": ""
     },
     {
+        "id": 5058,
+        "server": "glasgow.social",
+        "room_id": "!BOrDFgeDdZZbUvfjjs:glasgow.social",
+        "name": "Glasgow",
+        "topic": "https://glasgow.social | Events in The Gamer Club - Tech meetup: 6pm, first Fridays, Geek meetup: 6pm, last Fridays of the month)",
+        "num_joined_members": 1446,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/qbJKqoKoPhoXiUBcjIQlwmZL",
+        "canonical_alias": "#glasgow:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 561,
         "server": "matrix-federation.matrix.org",
         "room_id": "!TkUIddWdSHdjVaBLAs:blob.cat",
@@ -8213,19 +8226,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#bsky-reputation-and-moderation:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5058,
-        "server": "glasgow.social",
-        "room_id": "!BOrDFgeDdZZbUvfjjs:glasgow.social",
-        "name": "Glasgow",
-        "topic": "https://glasgow.social | Events in The Gamer Club - Tech meetup: 6pm, first Fridays, Geek meetup: 6pm, last Fridays of the month) | General meetup: Sat 15th June 2024 7pm",
-        "num_joined_members": 1363,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/qbJKqoKoPhoXiUBcjIQlwmZL",
-        "canonical_alias": "#glasgow:glasgow.social",
         "aliases": ""
     },
     {
@@ -13273,6 +13273,19 @@
         "aliases": ""
     },
     {
+        "id": 5059,
+        "server": "glasgow.social",
+        "room_id": "!WbyXiAXhtnEqgrSftB:glasgow.social",
+        "name": "Geek",
+        "topic": "https://www.meetup.com/The-Glasgow-Geeks/ | Board games: Alternating Tuesdays from 6:30pm in The Gamer Club and Curlers | Monthly meetup: 6pm Friday 28th Feb in The Gamer Club https://www.meetup.com/the-glasgow-geeks/events/305861342/ | https://lemmy.glasgow.social/c/geek",
+        "num_joined_members": 845,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/KHDKHsUYqSaTqHMWfxsijEco",
+        "canonical_alias": "#geek:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1167,
         "server": "matrix-federation.matrix.org",
         "room_id": "!HmaQdLcFgQGSwmHPoj:matrix.org",
@@ -13884,19 +13897,6 @@
         "aliases": ""
     },
     {
-        "id": 5059,
-        "server": "glasgow.social",
-        "room_id": "!WbyXiAXhtnEqgrSftB:glasgow.social",
-        "name": "Geek",
-        "topic": "https://www.meetup.com/The-Glasgow-Geeks/ | Board games: Alternating Tuesdays from 6:30pm in The Gamer Club and Curlers | Monthly meetup: 6pm Friday 28th Feb in The Gamer Club https://www.meetup.com/the-glasgow-geeks/events/305861342/ | https://lemmy.glasgow.social/c/geek",
-        "num_joined_members": 807,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/KHDKHsUYqSaTqHMWfxsijEco",
-        "canonical_alias": "#geek:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 46,
         "server": "matrix-federation.matrix.org",
         "room_id": "!sSktOPplyhJqhNXfPz:aria-net.org",
@@ -14066,6 +14066,19 @@
         "aliases": ""
     },
     {
+        "id": 2292,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
+        "name": "matrix / element",
+        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
+        "num_joined_members": 790,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
+        "canonical_alias": "#matrix:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 1124,
         "server": "matrix-federation.matrix.org",
         "room_id": "!UooEXUyePLHwiMqQii:matrix.org",
@@ -14076,19 +14089,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/xFHRcmoIQFaWsFTTteGLNdob",
         "canonical_alias": "#solus:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 2292,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!hpsvYXDsDZQBDQPYYH:gemeinsam.jetzt",
-        "name": "matrix / element",
-        "topic": "Fragen, Anregungen, Wünsche rund um matrix / element bei gemeinsam.jetzt",
-        "num_joined_members": 788,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/akKUYfWhCtGpestnkSewbCmw",
-        "canonical_alias": "#matrix:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -17108,6 +17108,19 @@
         "aliases": ""
     },
     {
+        "id": 5060,
+        "server": "glasgow.social",
+        "room_id": "!leStHhdaChbcjLKqga:glasgow.social",
+        "name": "Tech",
+        "topic": "All things tech in Glasgow (see also #coding #computers #opensource) Next event: Monthly tech social (The Gamer Club) [6pm, 1st Fridays of the month] https://wiki.glasgow.social/tech",
+        "num_joined_members": 607,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#tech:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1232,
         "server": "matrix-federation.matrix.org",
         "room_id": "!YgoAHLnaLzMjPVBfLF:matrix.org",
@@ -17339,6 +17352,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://mochiart.moe/tUCROyzjPhIdORWOGAYRbYkg",
         "canonical_alias": "#nsfw-irl-female:immercord.de",
+        "aliases": ""
+    },
+    {
+        "id": 5062,
+        "server": "glasgow.social",
+        "room_id": "!pbCJeLvLtsnsCOPciD:glasgow.social",
+        "name": "The Gamer Club",
+        "topic": "A members club for board gamers and video gamers - public chat - Next open day: Sat 14th Sep 2024 from 1pm",
+        "num_joined_members": 596,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/GBVRaGbovTxYOFffiFhZQAYe",
+        "canonical_alias": "#gamersclub:glasgow.social",
         "aliases": ""
     },
     {
@@ -17794,19 +17820,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#neorg-suggestions:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5060,
-        "server": "glasgow.social",
-        "room_id": "!leStHhdaChbcjLKqga:glasgow.social",
-        "name": "Tech",
-        "topic": "All things tech in Glasgow (see also #coding #computers #opensource) Next event: Monthly tech social (The Gamer Club) [6pm, 1st Fridays of the month] https://wiki.glasgow.social/tech",
-        "num_joined_members": 577,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#tech:glasgow.social",
         "aliases": ""
     },
     {
@@ -18613,19 +18626,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/CHftHbpvqOiXJznosndTFNbJ",
         "canonical_alias": "#rastapank-live:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5062,
-        "server": "glasgow.social",
-        "room_id": "!pbCJeLvLtsnsCOPciD:glasgow.social",
-        "name": "The Gamer Club",
-        "topic": "A members club for board gamers and video gamers - public chat - Next open day: Sat 14th Sep 2024 from 1pm",
-        "num_joined_members": 548,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/GBVRaGbovTxYOFffiFhZQAYe",
-        "canonical_alias": "#gamersclub:glasgow.social",
         "aliases": ""
     },
     {
@@ -20124,6 +20124,19 @@
         "aliases": ""
     },
     {
+        "id": 5061,
+        "server": "glasgow.social",
+        "room_id": "!uVhYeryxRiaOwTlATT:glasgow.social",
+        "name": "Open Source",
+        "topic": "https://opensource.glasgow.social | https://www.meetup.com/Open-Source-Glasgow/ | Next social: After work drinks in the pub (The Gamer Club) [6pm, 1st Fridays of the month] | Next tutorial: Command line for hackers Mon Mar 4th 6pm, The Gamer Club",
+        "num_joined_members": 478,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/NQPIjpSluEGAwUShHAJnCXYW",
+        "canonical_alias": "#opensource:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1460,
         "server": "matrix-federation.matrix.org",
         "room_id": "!uhWqsYjduJhcOpYbYr:matrix.org",
@@ -20436,19 +20449,6 @@
         "aliases": ""
     },
     {
-        "id": 5061,
-        "server": "glasgow.social",
-        "room_id": "!uVhYeryxRiaOwTlATT:glasgow.social",
-        "name": "Open Source",
-        "topic": "https://opensource.glasgow.social | https://www.meetup.com/Open-Source-Glasgow/ | Next social: After work drinks in the pub (The Gamer Club) [6pm, 1st Fridays of the month] | Next tutorial: Command line for hackers Mon Mar 4th 6pm, The Gamer Club",
-        "num_joined_members": 462,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/NQPIjpSluEGAwUShHAJnCXYW",
-        "canonical_alias": "#opensource:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 1470,
         "server": "matrix-federation.matrix.org",
         "room_id": "!JKhWqROjonJNwgoFmH:matrix.org",
@@ -20641,6 +20641,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#akl-scores:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5064,
+        "server": "glasgow.social",
+        "room_id": "!TAewuLymGysnpVzAGq:glasgow.social",
+        "name": "Board games",
+        "topic": "For folks that like tabletop gaming in all its forms.\nBoard Game Night Meetups every Tuesday: https://www.meetup.com/the-glasgow-geeks | https://www.glasgowboardgames.com",
+        "num_joined_members": 449,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/WiDyOKEekrFLgnANjfudoxln",
+        "canonical_alias": "#boardgames:glasgow.social",
         "aliases": ""
     },
     {
@@ -20888,19 +20901,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#vtorrent:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5064,
-        "server": "glasgow.social",
-        "room_id": "!TAewuLymGysnpVzAGq:glasgow.social",
-        "name": "Board games",
-        "topic": "For folks that like tabletop gaming in all its forms.\nBoard Game Night Meetups every Tuesday: https://www.meetup.com/the-glasgow-geeks | https://www.glasgowboardgames.com",
-        "num_joined_members": 437,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/WiDyOKEekrFLgnANjfudoxln",
-        "canonical_alias": "#boardgames:glasgow.social",
         "aliases": ""
     },
     {
@@ -21775,6 +21775,19 @@
         "aliases": ""
     },
     {
+        "id": 5063,
+        "server": "glasgow.social",
+        "room_id": "!AAvJVaBaKKuyxjrScz:glasgow.social",
+        "name": "Reddit",
+        "topic": "https://www.reddit.com/r/glasgow | https://wiki.glasgow.social/reddit | Next Meetup: Sat 15th June, 7pm in The Gamer Club | https://wiki.glasgow.social/reddit_meetup_week_2024",
+        "num_joined_members": 385,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/VSMMZxuzxKXVyviaOUGzfJNd",
+        "canonical_alias": "#reddit:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 2258,
         "server": "matrix.grin.hu",
         "room_id": "!cIDgYYXARqaYQOqtFy:matrix.org",
@@ -21850,19 +21863,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://nope.chat/WVpEhTDvSSPkBHRptDsJrbow",
         "canonical_alias": "#lobby:nope.chat",
-        "aliases": ""
-    },
-    {
-        "id": 5063,
-        "server": "glasgow.social",
-        "room_id": "!AAvJVaBaKKuyxjrScz:glasgow.social",
-        "name": "Reddit",
-        "topic": "https://www.reddit.com/r/glasgow | https://wiki.glasgow.social/reddit | Next Meetup: Sat 15th June, 7pm in The Gamer Club | https://wiki.glasgow.social/reddit_meetup_week_2024",
-        "num_joined_members": 371,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/VSMMZxuzxKXVyviaOUGzfJNd",
-        "canonical_alias": "#reddit:glasgow.social",
         "aliases": ""
     },
     {
@@ -22032,6 +22032,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://mozilla.org/330b94a11ea3d06269bc7d002e27dc22991c43891784320305905270784",
         "canonical_alias": "#theblock:irregularchat.com",
+        "aliases": ""
+    },
+    {
+        "id": 5067,
+        "server": "glasgow.social",
+        "room_id": "!hsAEluVojUQfFgfuMR:glasgow.social",
+        "name": "Movies & TV",
+        "topic": "Glasgow Movie Club - https://www.meetup.com/glasgow-movie-group/ | Upcoming screenings: The Room cult movie, Fri 21st Nov",
+        "num_joined_members": 347,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#movies:glasgow.social",
         "aliases": ""
     },
     {
@@ -22308,6 +22321,19 @@
         "aliases": ""
     },
     {
+        "id": 5065,
+        "server": "glasgow.social",
+        "room_id": "!ApzzRrcNmgmKcfQZDn:glasgow.social",
+        "name": "Glasgow Gig Goers",
+        "topic": "For chat relating to live music in Glasgow and the surrounding area.",
+        "num_joined_members": 307,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/UNOYHzqkvNzFajmVUMHYnNvZ",
+        "canonical_alias": "#gigs:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 116648,
         "server": "matrix.grin.hu",
         "room_id": "!IyxAXBqViWHZfUkWjh:etke.cc",
@@ -22412,19 +22438,6 @@
         "aliases": ""
     },
     {
-        "id": 5067,
-        "server": "glasgow.social",
-        "room_id": "!hsAEluVojUQfFgfuMR:glasgow.social",
-        "name": "Movies & TV",
-        "topic": "Glasgow Movie Club - https://www.meetup.com/glasgow-movie-group/ | Upcoming screenings: The Room cult movie, Fri 21st Nov",
-        "num_joined_members": 296,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#movies:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 2293,
         "server": "matrix.gemeinsam.jetzt",
         "room_id": "!BaXVucgDTZWOFrZrcV:gemeinsam.jetzt",
@@ -22464,6 +22477,19 @@
         "aliases": ""
     },
     {
+        "id": 5066,
+        "server": "glasgow.social",
+        "room_id": "!eFyUHWIsaXkizDjwaB:glasgow.social",
+        "name": "Poker",
+        "topic": "https://livepokerevents.co.uk | https://wiki.glasgow.social/poker | Gamer Club monthly tournament: Sat 14th June 2025 https://meetup.glasgow.social/events/c384a190-f8d1-488b-a0fb-d3063cc90ad8",
+        "num_joined_members": 292,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/wNEafljEfljhtXxuxHejsOPk",
+        "canonical_alias": "#poker:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1616,
         "server": "matrix-federation.matrix.org",
         "room_id": "!PeNjvfJWqotSoupebY:matrix.org",
@@ -22490,19 +22516,6 @@
         "aliases": ""
     },
     {
-        "id": 5065,
-        "server": "glasgow.social",
-        "room_id": "!ApzzRrcNmgmKcfQZDn:glasgow.social",
-        "name": "Glasgow Gig Goers",
-        "topic": "For chat relating to live music in Glasgow and the surrounding area.",
-        "num_joined_members": 290,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/UNOYHzqkvNzFajmVUMHYnNvZ",
-        "canonical_alias": "#gigs:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 1594,
         "server": "matrix-federation.matrix.org",
         "room_id": "!ORfrUEFeWFcHAMLFLr:matrix.org",
@@ -22513,19 +22526,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/FxzPBaqfVdOMhLayIUtiYQIE",
         "canonical_alias": "#fedwiki:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5066,
-        "server": "glasgow.social",
-        "room_id": "!eFyUHWIsaXkizDjwaB:glasgow.social",
-        "name": "Poker",
-        "topic": "https://livepokerevents.co.uk | https://wiki.glasgow.social/poker | Gamer Club monthly tournament: Sat 14th June 2025 https://meetup.glasgow.social/events/c384a190-f8d1-488b-a0fb-d3063cc90ad8",
-        "num_joined_members": 285,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/wNEafljEfljhtXxuxHejsOPk",
-        "canonical_alias": "#poker:glasgow.social",
         "aliases": ""
     },
     {
@@ -22552,6 +22552,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#chargoontest:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5071,
+        "server": "glasgow.social",
+        "room_id": "!WedhBaqNcaZixxVsrf:glasgow.social",
+        "name": "D&D & TTRPGs",
+        "topic": "Dungeons and Dragons and other RPG games - next one shot afternoon: Sun 6th Oct 2024 1pm at The Gamer Club (https://www.meetup.com/the-glasgow-geeks/events/303328474/)",
+        "num_joined_members": 283,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#dnd:glasgow.social",
         "aliases": ""
     },
     {
@@ -22695,19 +22708,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://tapenet.org/QUlMnmWfwrlKXouUBwOHNLUS",
         "canonical_alias": "#go-lang:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5071,
-        "server": "glasgow.social",
-        "room_id": "!WedhBaqNcaZixxVsrf:glasgow.social",
-        "name": "D&D & TTRPGs",
-        "topic": "Dungeons and Dragons and other RPG games - next one shot afternoon: Sun 6th Oct 2024 1pm at The Gamer Club (https://www.meetup.com/the-glasgow-geeks/events/303328474/)",
-        "num_joined_members": 269,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#dnd:glasgow.social",
         "aliases": ""
     },
     {
@@ -22893,6 +22893,32 @@
         "aliases": ""
     },
     {
+        "id": 5068,
+        "server": "glasgow.social",
+        "room_id": "!ErqvbcUIrfpTRxWHWx:glasgow.social",
+        "name": "Computers",
+        "topic": "All things computer geek and computer science\n(HackerNews front page feed) | Social meetup, 6pm First Friday of every month, Bon Accord",
+        "num_joined_members": 245,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#computer:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5069,
+        "server": "glasgow.social",
+        "room_id": "!dMnoJAPMMbmBQeSWTV:glasgow.social",
+        "name": "PC Gaming",
+        "topic": "Come play some games with us!  https://wiki.glasgow.social/pc_gaming | Next LAN Party: Sun 29th from noon https://www.meetup.com/the-glasgow-geeks/events/303461724/",
+        "num_joined_members": 245,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/nwnpgWCWQsEgCYEbtJAvWzCG",
+        "canonical_alias": "#pcgaming:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1614,
         "server": "matrix-federation.matrix.org",
         "room_id": "!bkddhlNVssebaiuyuj:matrix.org",
@@ -22997,19 +23023,6 @@
         "aliases": ""
     },
     {
-        "id": 5069,
-        "server": "glasgow.social",
-        "room_id": "!dMnoJAPMMbmBQeSWTV:glasgow.social",
-        "name": "PC Gaming",
-        "topic": "Come play some games with us!  https://wiki.glasgow.social/pc_gaming | Next LAN Party: Sun 29th from noon https://www.meetup.com/the-glasgow-geeks/events/303461724/",
-        "num_joined_members": 233,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/nwnpgWCWQsEgCYEbtJAvWzCG",
-        "canonical_alias": "#pcgaming:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 126039,
         "server": "matrix.fayedollchat.com",
         "room_id": "!aiXhETBElDNNTtLELK:matrix.fayedollchat.com",
@@ -23075,16 +23088,16 @@
         "aliases": ""
     },
     {
-        "id": 5068,
+        "id": 5070,
         "server": "glasgow.social",
-        "room_id": "!ErqvbcUIrfpTRxWHWx:glasgow.social",
-        "name": "Computers",
-        "topic": "All things computer geek and computer science\n(HackerNews front page feed) | Social meetup, 6pm First Friday of every month, Bon Accord",
+        "room_id": "!KxcbqlGjHKmYpnIGMc:glasgow.social",
+        "name": "Book Group",
+        "topic": "Sci-fi book group, meets 3rd Wednesday of the month\nNext event: Wed Sep 16th, 6:30pm - Horror Sci-fi novels at The Gamer Club\nhttps://www.meetup.com/the-glasgow-geeks/events/316252128/",
         "num_joined_members": 229,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#computer:glasgow.social",
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/BqQuFDYinCMIBWyEsdKFzAOR",
+        "canonical_alias": "#bookgroup:glasgow.social",
         "aliases": ""
     },
     {
@@ -23137,19 +23150,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.netho.tk/XKmOUKeGKyELuUpTWvnDPrZB",
         "canonical_alias": "#toxspace:matrix.netho.tk",
-        "aliases": ""
-    },
-    {
-        "id": 5070,
-        "server": "glasgow.social",
-        "room_id": "!KxcbqlGjHKmYpnIGMc:glasgow.social",
-        "name": "Book Group",
-        "topic": "Sci-fi book group, meets 3rd Wednesday of the month\nNext event: Wed Sep 16th, 6:30pm - Horror Sci-fi novels at The Gamer Club\nhttps://www.meetup.com/the-glasgow-geeks/events/316252128/",
-        "num_joined_members": 226,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/BqQuFDYinCMIBWyEsdKFzAOR",
-        "canonical_alias": "#bookgroup:glasgow.social",
         "aliases": ""
     },
     {
@@ -23335,6 +23335,19 @@
         "aliases": ""
     },
     {
+        "id": 5072,
+        "server": "glasgow.social",
+        "room_id": "!zHxtyeRDkPgqBzSSbK:glasgow.social",
+        "name": "Coding",
+        "topic": "Programming chat and live tutorials/workshops | Next event: After work social meetup (The Gamer Club) [6pm, 1st Fridays of the month]",
+        "num_joined_members": 213,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#coding:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 2541,
         "server": "matrix.grin.hu",
         "room_id": "!QMjJABdmqAvwryzifM:matrix.cocamserverguild.com",
@@ -23488,19 +23501,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/ccKagqPdKYMSUDGQsbslFGnT",
         "canonical_alias": "#freifunk:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5072,
-        "server": "glasgow.social",
-        "room_id": "!zHxtyeRDkPgqBzSSbK:glasgow.social",
-        "name": "Coding",
-        "topic": "Programming chat and live tutorials/workshops | Next event: After work social meetup (The Gamer Club) [6pm, 1st Fridays of the month]",
-        "num_joined_members": 205,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#coding:glasgow.social",
         "aliases": ""
     },
     {
@@ -23855,6 +23855,19 @@
         "aliases": ""
     },
     {
+        "id": 5073,
+        "server": "glasgow.social",
+        "room_id": "!OMPxgggpBYtpOuDpSB:glasgow.social",
+        "name": "2600",
+        "topic": "https://www.2600glasgow.com - Hacker/computer security/infosec monthly meetings from 6pm first Friday of the month - The Gamer Club, 153 Bath Lane, Glasgow | https://wiki.glasgow.social/infosec",
+        "num_joined_members": 183,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#2600:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 12028,
         "server": "matrix.grin.hu",
         "room_id": "!gAwUAKJoCAuYnIoNeV:grin.hu",
@@ -23969,19 +23982,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://server.matrix4ulm.de/AVUTXVvUxOxAsYxvMyUIkRsb",
         "canonical_alias": "#freiraum:server.matrix4ulm.de",
-        "aliases": ""
-    },
-    {
-        "id": 5073,
-        "server": "glasgow.social",
-        "room_id": "!OMPxgggpBYtpOuDpSB:glasgow.social",
-        "name": "2600",
-        "topic": "https://www.2600glasgow.com - Hacker/computer security/infosec monthly meetings from 6pm first Friday of the month - The Gamer Club, 153 Bath Lane, Glasgow | https://wiki.glasgow.social/infosec",
-        "num_joined_members": 175,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#2600:glasgow.social",
         "aliases": ""
     },
     {
@@ -24466,6 +24466,19 @@
         "aliases": ""
     },
     {
+        "id": 5074,
+        "server": "glasgow.social",
+        "room_id": "!vXjVVRPbolcrxdXHKh:glasgow.social",
+        "name": "The Funny",
+        "topic": "Comedy duh",
+        "num_joined_members": 151,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#'thefunny:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 110957,
         "server": "matrix.grin.hu",
         "room_id": "!zNuLDkZCbKwCoePBzm:grin.hu",
@@ -24557,6 +24570,32 @@
         "aliases": ""
     },
     {
+        "id": 5075,
+        "server": "glasgow.social",
+        "room_id": "!QNuwSMusRmpNQzYMWb:glasgow.social",
+        "name": "Science",
+        "topic": "Pint of Science events in Glasgow - 22nd to 24th May 2023 https://pintofscience.co.uk/",
+        "num_joined_members": 147,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/tNQMyBZuYaueoPcWsJPNzKJh",
+        "canonical_alias": "#science:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5088,
+        "server": "glasgow.social",
+        "room_id": "!KCdDtSGHeaypHkzGME:glasgow.social",
+        "name": "AI",
+        "topic": "All things AI, ML and LLM | https://wiki.glasgow.social/AI",
+        "num_joined_members": 147,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#ai:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1727,
         "server": "matrix-federation.matrix.org",
         "room_id": "!buCWxRcaWTHYRpijXE:matrix.org",
@@ -24580,19 +24619,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#mscXXXX.@witchonabike:nope.chat",
-        "aliases": ""
-    },
-    {
-        "id": 5074,
-        "server": "glasgow.social",
-        "room_id": "!vXjVVRPbolcrxdXHKh:glasgow.social",
-        "name": "The Funny",
-        "topic": "Comedy duh",
-        "num_joined_members": 146,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#'thefunny:glasgow.social",
         "aliases": ""
     },
     {
@@ -24700,19 +24726,6 @@
         "aliases": ""
     },
     {
-        "id": 5075,
-        "server": "glasgow.social",
-        "room_id": "!QNuwSMusRmpNQzYMWb:glasgow.social",
-        "name": "Science",
-        "topic": "Pint of Science events in Glasgow - 22nd to 24th May 2023 https://pintofscience.co.uk/",
-        "num_joined_members": 140,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/tNQMyBZuYaueoPcWsJPNzKJh",
-        "canonical_alias": "#science:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 1431,
         "server": "matrix-federation.matrix.org",
         "room_id": "!nKJQdpqGogdsStyswc:matrix.org",
@@ -24762,6 +24775,19 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#openmw-shaders:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5093,
+        "server": "glasgow.social",
+        "room_id": "!bUslACXzcIDfdZnCpZ:glasgow.social",
+        "name": "LGBTQ",
+        "topic": "https://wiki.glasgow.social/lgbtq",
+        "num_joined_members": 137,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/HRcCQUCJQOefsBJwZgdWcNXh",
+        "canonical_alias": "#lgbtq:glasgow.social",
         "aliases": ""
     },
     {
@@ -25012,19 +25038,6 @@
         "aliases": ""
     },
     {
-        "id": 5088,
-        "server": "glasgow.social",
-        "room_id": "!KCdDtSGHeaypHkzGME:glasgow.social",
-        "name": "AI",
-        "topic": "All things AI, ML and LLM | https://wiki.glasgow.social/AI",
-        "num_joined_members": 127,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#ai:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 14211,
         "server": "matrix-federation.matrix.org",
         "room_id": "!dfYiVDamZlqoCMeonP:matrix.org",
@@ -25103,19 +25116,6 @@
         "aliases": ""
     },
     {
-        "id": 5093,
-        "server": "glasgow.social",
-        "room_id": "!bUslACXzcIDfdZnCpZ:glasgow.social",
-        "name": "LGBTQ",
-        "topic": "https://wiki.glasgow.social/lgbtq",
-        "num_joined_members": 122,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/HRcCQUCJQOefsBJwZgdWcNXh",
-        "canonical_alias": "#lgbtq:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 2557,
         "server": "nope.chat",
         "room_id": "!ZgcSkgXPxdyLhGnNpY:nakama.tv",
@@ -25126,6 +25126,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#memes:nakama.tv",
+        "aliases": ""
+    },
+    {
+        "id": 5083,
+        "server": "glasgow.social",
+        "room_id": "!TIqjcxEIgpcDBXhLzu:glasgow.social",
+        "name": "Minecraft",
+        "topic": "https://wiki.glasgow.social/minecraft | https://mc.0xm.net:8081/\nUpdated server to 1.21.4",
+        "num_joined_members": 121,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/VsurviogKmqsfSzCBvaZkbYB",
+        "canonical_alias": "#minecraft:glasgow.social",
         "aliases": ""
     },
     {
@@ -25246,6 +25259,32 @@
         "aliases": ""
     },
     {
+        "id": 5078,
+        "server": "glasgow.social",
+        "room_id": "!VkTtsinbeiVlkJwaSW:glasgow.social",
+        "name": "Politics",
+        "topic": "Dumb but important.",
+        "num_joined_members": 116,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/AJkjJOPgNXYeteIcDVRDRNkl",
+        "canonical_alias": "#politics:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5080,
+        "server": "glasgow.social",
+        "room_id": "!CuEvsIRGTEPVxDOJMt:glasgow.social",
+        "name": "Stand-up Comedy",
+        "topic": "https://comedy.glasgow.social/ - https://peertube.glasgow.social/video-channels/standup/videos | Join us at Laugh in the Park - Sat 24th July 2021, 7pm",
+        "num_joined_members": 116,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#comedy:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 107120,
         "server": "matrix.it-syndik.at",
         "room_id": "!wgMkHUaxADIQSQDZOZ:it-syndik.at",
@@ -25298,16 +25337,16 @@
         "aliases": ""
     },
     {
-        "id": 5083,
+        "id": 5079,
         "server": "glasgow.social",
-        "room_id": "!TIqjcxEIgpcDBXhLzu:glasgow.social",
-        "name": "Minecraft",
-        "topic": "https://wiki.glasgow.social/minecraft | https://mc.0xm.net:8081/\nUpdated server to 1.21.4",
+        "room_id": "!FGzttegilRQaqxZrcj:glasgow.social",
+        "name": "Pubs",
+        "topic": "https://pubs.glasgow.social",
         "num_joined_members": 114,
         "world_readable": 0,
         "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/VsurviogKmqsfSzCBvaZkbYB",
-        "canonical_alias": "#minecraft:glasgow.social",
+        "avatar_url": null,
+        "canonical_alias": "#pubs:glasgow.social",
         "aliases": ""
     },
     {
@@ -25402,19 +25441,6 @@
         "aliases": ""
     },
     {
-        "id": 5080,
-        "server": "glasgow.social",
-        "room_id": "!CuEvsIRGTEPVxDOJMt:glasgow.social",
-        "name": "Stand-up Comedy",
-        "topic": "https://comedy.glasgow.social/ - https://peertube.glasgow.social/video-channels/standup/videos | Join us at Laugh in the Park - Sat 24th July 2021, 7pm",
-        "num_joined_members": 112,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#comedy:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 1716,
         "server": "matrix-federation.matrix.org",
         "room_id": "!DjtOqdPZoxZMJpyRJK:matrix.org",
@@ -25425,19 +25451,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/VbCYKhOTNJaWKPilVHLgcgFX",
         "canonical_alias": "#osmcz:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5078,
-        "server": "glasgow.social",
-        "room_id": "!VkTtsinbeiVlkJwaSW:glasgow.social",
-        "name": "Politics",
-        "topic": "Dumb but important.",
-        "num_joined_members": 111,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/AJkjJOPgNXYeteIcDVRDRNkl",
-        "canonical_alias": "#politics:glasgow.social",
         "aliases": ""
     },
     {
@@ -25477,19 +25490,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/UZiNfAkWmbSWMTfcqDzspXPE",
         "canonical_alias": "#splobby:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5079,
-        "server": "glasgow.social",
-        "room_id": "!FGzttegilRQaqxZrcj:glasgow.social",
-        "name": "Pubs",
-        "topic": "https://pubs.glasgow.social",
-        "num_joined_members": 109,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#pubs:glasgow.social",
         "aliases": ""
     },
     {
@@ -25766,6 +25766,19 @@
         "aliases": ""
     },
     {
+        "id": 5084,
+        "server": "glasgow.social",
+        "room_id": "!YjNvhZRNQnwnQBErnI:glasgow.social",
+        "name": "Outdoors",
+        "topic": "Walking, hiking and all things outdoors",
+        "num_joined_members": 105,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#outdoors:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 1699,
         "server": "matrix-federation.matrix.org",
         "room_id": "!XKEDafqWlrcijVGnIg:gitter.im",
@@ -25961,6 +25974,45 @@
         "aliases": ""
     },
     {
+        "id": 5086,
+        "server": "glasgow.social",
+        "room_id": "!NDDnCFcdUsueUskRqv:glasgow.social",
+        "name": "Whisky",
+        "topic": "Private Whisky Tasting Night, Friday the 15th of January 2027, 19:00 @ The Gamer Club. £30 per person. Personally curated with homage to the Oh God of Hangovers arvsood who has kindly allowed me to pick bottles from my stash and pour you some tasty volatile hydroxyl compounds, topped off with a poker card raffle to win yourself a little prize or a bottle. First one of the new year, lets make it a banger! Get your arse along. Sláinte!\n\n*** RSVP SIGN UP HERE https://livepokerevents.co.uk/whisky/ ***",
+        "num_joined_members": 99,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#whisky:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 9126,
+        "server": "glasgow.social",
+        "room_id": "!aoqjKTPZTzfaYnyiBl:glasgow.social",
+        "name": "Python",
+        "topic": null,
+        "num_joined_members": 99,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#python:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5087,
+        "server": "glasgow.social",
+        "room_id": "!XhPwFNLHHKJygrJHKC:glasgow.social",
+        "name": "Glasgow Wiki",
+        "topic": "https://wiki.glasgow.social",
+        "num_joined_members": 98,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#wiki:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 26475,
         "server": "matrix.unloze.com",
         "room_id": "!HbKgMQOBYRcscXamRT:matrix.unloze.com",
@@ -26010,6 +26062,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#readytoexplodelawfr:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5082,
+        "server": "glasgow.social",
+        "room_id": "!JOCthZUubWtdFFMXsm:glasgow.social",
+        "name": "Hack Thursday",
+        "topic": "https://hackthurs.day/ - likeminded infoseccers talk some cyber and non-cyber stuff.",
+        "num_joined_members": 97,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/AIfiXZEyinRqYKRzbCakYImA",
+        "canonical_alias": "#hackthursday:glasgow.social",
         "aliases": ""
     },
     {
@@ -26078,19 +26143,6 @@
         "aliases": ""
     },
     {
-        "id": 5084,
-        "server": "glasgow.social",
-        "room_id": "!YjNvhZRNQnwnQBErnI:glasgow.social",
-        "name": "Outdoors",
-        "topic": "Walking, hiking and all things outdoors",
-        "num_joined_members": 96,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#outdoors:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 1726,
         "server": "matrix-federation.matrix.org",
         "room_id": "!phYIywrfKiSPUgDIwt:matrix.org",
@@ -26153,19 +26205,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://gnulinux.club/czwGPNiYbtHdbirIvrTYgXie",
         "canonical_alias": "#pubglug:gnulinux.club",
-        "aliases": ""
-    },
-    {
-        "id": 5087,
-        "server": "glasgow.social",
-        "room_id": "!XhPwFNLHHKJygrJHKC:glasgow.social",
-        "name": "Glasgow Wiki",
-        "topic": "https://wiki.glasgow.social",
-        "num_joined_members": 94,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#wiki:glasgow.social",
         "aliases": ""
     },
     {
@@ -26247,32 +26286,6 @@
         "aliases": ""
     },
     {
-        "id": 5086,
-        "server": "glasgow.social",
-        "room_id": "!NDDnCFcdUsueUskRqv:glasgow.social",
-        "name": "Whisky",
-        "topic": "Private Whisky Tasting Night, Friday the 10th of July 2026 at 19:00. £25 per person. Personally curated with homage to the Oh God of Hangovers @arvsood:glasgow.social who has kindly allowed me to pick bottles from my stash and pour you some hopefully tasty volatile hydroxyl compounds. Get your arse along. Sláinte! https://livepokerevents.co.uk/whisky/ ",
-        "num_joined_members": 91,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#whisky:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 9126,
-        "server": "glasgow.social",
-        "room_id": "!aoqjKTPZTzfaYnyiBl:glasgow.social",
-        "name": "Python",
-        "topic": null,
-        "num_joined_members": 91,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#python:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 131057,
         "server": "immercord.de",
         "room_id": "!laiCavBTscVJipxRCz:immercord.de",
@@ -26283,6 +26296,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://immercord.de/bBmgZPwuyxpkHZiJBcOpNnkP",
         "canonical_alias": "#immernachtreich:immercord.de",
+        "aliases": ""
+    },
+    {
+        "id": 5113,
+        "server": "glasgow.social",
+        "room_id": "!tlPgfNjcuYqyaaHodZ:glasgow.social",
+        "name": "Video Games",
+        "topic": "A place to arrange game nights.  Next official meetup in the club: Sun 29th Oct and Sat 12th Oct",
+        "num_joined_members": 90,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#videogames:glasgow.social",
         "aliases": ""
     },
     {
@@ -26377,19 +26403,6 @@
         "aliases": ""
     },
     {
-        "id": 5082,
-        "server": "glasgow.social",
-        "room_id": "!JOCthZUubWtdFFMXsm:glasgow.social",
-        "name": "Hack Thursday",
-        "topic": "https://hackthurs.day/ - likeminded infoseccers talk some cyber and non-cyber stuff.",
-        "num_joined_members": 89,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/AIfiXZEyinRqYKRzbCakYImA",
-        "canonical_alias": "#hackthursday:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 107390,
         "server": "matrix.opulus.space",
         "room_id": "!yiOjkSfmzoxgyplMRd:matrix.org",
@@ -26426,6 +26439,32 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/kdnSNrMjdrLXnKGflFoivNzs",
         "canonical_alias": "#gbnc-associate:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5076,
+        "server": "glasgow.social",
+        "room_id": "!JsGIrLtasidHugHgEP:glasgow.social",
+        "name": "Stormplay (English)",
+        "topic": null,
+        "num_joined_members": 88,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/pacYBfOAAiNCjnvYKHsPtbcm",
+        "canonical_alias": "#stormplay-english:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5091,
+        "server": "glasgow.social",
+        "room_id": "!wTsrMuizQMcmnuAmAE:glasgow.social",
+        "name": "Photography",
+        "topic": null,
+        "num_joined_members": 88,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#photography:glasgow.social",
         "aliases": ""
     },
     {
@@ -26504,19 +26543,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/MWYrlFaBqjOzWxyrryghWlxn",
         "canonical_alias": "#webtolove:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 5076,
-        "server": "glasgow.social",
-        "room_id": "!JsGIrLtasidHugHgEP:glasgow.social",
-        "name": "Stormplay (English)",
-        "topic": null,
-        "num_joined_members": 86,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/pacYBfOAAiNCjnvYKHsPtbcm",
-        "canonical_alias": "#stormplay-english:glasgow.social",
         "aliases": ""
     },
     {
@@ -26673,19 +26699,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.netho.tk/tirgTTOPiDoOcRDPfkzyLMIh",
         "canonical_alias": null,
-        "aliases": ""
-    },
-    {
-        "id": 5091,
-        "server": "glasgow.social",
-        "room_id": "!wTsrMuizQMcmnuAmAE:glasgow.social",
-        "name": "Photography",
-        "topic": null,
-        "num_joined_members": 83,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#photography:glasgow.social",
         "aliases": ""
     },
     {
@@ -26858,16 +26871,16 @@
         "aliases": ""
     },
     {
-        "id": 5113,
+        "id": 5081,
         "server": "glasgow.social",
-        "room_id": "!tlPgfNjcuYqyaaHodZ:glasgow.social",
-        "name": "Video Games",
-        "topic": "A place to arrange game nights.  Next official meetup in the club: Sun 29th Oct and Sat 12th Oct",
+        "room_id": "!RpHrExbNmsUqhDsqBS:glasgow.social",
+        "name": "Game Developers",
+        "topic": "https://wiki.glasgow.social/gamedev | Social meetup Fri 6th Sep at The Gamer Club, from 6pm - https://www.meetup.com/videogames-glasgow/events/302786428/",
         "num_joined_members": 80,
         "world_readable": 1,
         "guest_can_join": 0,
         "avatar_url": null,
-        "canonical_alias": "#videogames:glasgow.social",
+        "canonical_alias": "#gamedev:glasgow.social",
         "aliases": ""
     },
     {
@@ -26936,6 +26949,19 @@
         "aliases": ""
     },
     {
+        "id": 5077,
+        "server": "glasgow.social",
+        "room_id": "!CqsCuiwtHJUAFnoDRL:glasgow.social",
+        "name": "Ten Forward",
+        "topic": "Star Trek Meetup - Sun March 3rd 2024 - ST themed board games from noon, then movie screening from 6pm.  https://www.meetup.com/the-glasgow-geeks/events/292345959/",
+        "num_joined_members": 78,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/wLsCpMoTPriZnlTfsGZVFbuD",
+        "canonical_alias": "#tenforward:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 11801,
         "server": "chat.marimoko.biz",
         "room_id": "!OZMUctNHtVsWfaiQKF:chat.marimoko.biz",
@@ -26988,19 +27014,6 @@
         "aliases": ""
     },
     {
-        "id": 5077,
-        "server": "glasgow.social",
-        "room_id": "!CqsCuiwtHJUAFnoDRL:glasgow.social",
-        "name": "Ten Forward",
-        "topic": "Star Trek Meetup - Sun March 3rd 2024 - ST themed board games from noon, then movie screening from 6pm.  https://www.meetup.com/the-glasgow-geeks/events/292345959/",
-        "num_joined_members": 77,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/wLsCpMoTPriZnlTfsGZVFbuD",
-        "canonical_alias": "#tenforward:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 115583,
         "server": "matrix.grin.hu",
         "room_id": "!QoggZQAIEmavvrcdOH:grin.hu",
@@ -27024,6 +27037,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#Cumfetish:libcom.de",
+        "aliases": ""
+    },
+    {
+        "id": 15101,
+        "server": "glasgow.social",
+        "room_id": "!PZltzGowdiuGoTIefw:glasgow.social",
+        "name": "Neurodiversity",
+        "topic": "Upcoming neurodiversity Q&A meetup: Sat 16th Nov 7pm https://www.meetup.com/the-glasgow-geeks/events/303922821/",
+        "num_joined_members": 76,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#neurodivergent:glasgow.social",
         "aliases": ""
     },
     {
@@ -27196,19 +27222,6 @@
         "aliases": ""
     },
     {
-        "id": 5081,
-        "server": "glasgow.social",
-        "room_id": "!RpHrExbNmsUqhDsqBS:glasgow.social",
-        "name": "Game Developers",
-        "topic": "https://wiki.glasgow.social/gamedev | Social meetup Fri 6th Sep at The Gamer Club, from 6pm - https://www.meetup.com/videogames-glasgow/events/302786428/",
-        "num_joined_members": 74,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#gamedev:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 102375,
         "server": "matrix-federation.matrix.org",
         "room_id": "!nvWCajIZYfMRbzvDCq:postmarketos.org",
@@ -27284,6 +27297,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://frens.io/lrQOkdzYzBmWYmqYluuWFRrV",
         "canonical_alias": "#conky:frens.io",
+        "aliases": ""
+    },
+    {
+        "id": 5089,
+        "server": "glasgow.social",
+        "room_id": "!BSFxNrAdMdaaZeXosC:glasgow.social",
+        "name": "Skeptics",
+        "topic": "https://glasgowskeptics.com/ Next event: 7:15pm Tue Jan 16th in The Admiral Woods Bar - Scotland: A Brief Geological History – Luisa Hendry",
+        "num_joined_members": 73,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#skeptics:glasgow.social",
         "aliases": ""
     },
     {
@@ -27482,19 +27508,6 @@
         "aliases": ""
     },
     {
-        "id": 15101,
-        "server": "glasgow.social",
-        "room_id": "!PZltzGowdiuGoTIefw:glasgow.social",
-        "name": "Neurodiversity",
-        "topic": "Upcoming neurodiversity Q&A meetup: Sat 16th Nov 7pm https://www.meetup.com/the-glasgow-geeks/events/303922821/",
-        "num_joined_members": 69,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#neurodivergent:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 26477,
         "server": "matrix.unloze.com",
         "room_id": "!MdBYBMBEOzpfBgPWZp:matrix.unloze.com",
@@ -27531,19 +27544,6 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#media-chat:cutefunny.art",
-        "aliases": ""
-    },
-    {
-        "id": 5089,
-        "server": "glasgow.social",
-        "room_id": "!BSFxNrAdMdaaZeXosC:glasgow.social",
-        "name": "Skeptics",
-        "topic": "https://glasgowskeptics.com/ Next event: 7:15pm Tue Jan 16th in The Admiral Woods Bar - Scotland: A Brief Geological History – Luisa Hendry",
-        "num_joined_members": 68,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#skeptics:glasgow.social",
         "aliases": ""
     },
     {
@@ -27895,6 +27895,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#fuckoutsheltel:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5090,
+        "server": "glasgow.social",
+        "room_id": "!PGSlDUYmKdZUGVlirQ:glasgow.social",
+        "name": "Mastodon",
+        "topic": "Glasgow toots from the Fediverse and Matrix users (https://opensource.glasgow.social/matrix/mastodon)",
+        "num_joined_members": 61,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#mastodon:glasgow.social",
         "aliases": ""
     },
     {
@@ -28522,6 +28535,19 @@
         "aliases": ""
     },
     {
+        "id": 5111,
+        "server": "glasgow.social",
+        "room_id": "!NYRlrYujWhAyfpDYkS:glasgow.social",
+        "name": "The Red Door",
+        "topic": "If you know, you know :) https://thereddoor.glasgow.social/",
+        "num_joined_members": 55,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#TheRedDoor:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 49981,
         "server": "matrix.juggler.jp",
         "room_id": "!PIVmBVysxUcjrCiosM:matrix.juggler.jp",
@@ -28665,6 +28691,19 @@
         "aliases": ""
     },
     {
+        "id": 5095,
+        "server": "glasgow.social",
+        "room_id": "!xKrHDnhCzGCYHqjxzu:glasgow.social",
+        "name": "Freecycle & Freegle",
+        "topic": "Feeds from https://freecycle.org/town/GlasgowUK and https://www.ilovefreegle.org/explore/glasgow-freeshare",
+        "num_joined_members": 54,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/moFosjMJVbJVMaJoveAdZMwh",
+        "canonical_alias": "#freecycle:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 14863,
         "server": "matrix.chat.semantic.works",
         "room_id": "!UvsNJLgJaRoxSIvzgb:chat.semantic.works",
@@ -28753,6 +28792,19 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#otheranime:cutefunny.art",
+        "aliases": ""
+    },
+    {
+        "id": 5112,
+        "server": "glasgow.social",
+        "room_id": "!KjaENjLdWSYtLzDPwy:glasgow.social",
+        "name": "Cue Ball",
+        "topic": "Pool, snooker and billiards players unite",
+        "num_joined_members": 53,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#pool:glasgow.social",
         "aliases": ""
     },
     {
@@ -28883,19 +28935,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#vtubers:nakama.tv",
-        "aliases": ""
-    },
-    {
-        "id": 5111,
-        "server": "glasgow.social",
-        "room_id": "!NYRlrYujWhAyfpDYkS:glasgow.social",
-        "name": "The Red Door",
-        "topic": "If you know, you know :) https://thereddoor.glasgow.social/",
-        "num_joined_members": 52,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#TheRedDoor:glasgow.social",
         "aliases": ""
     },
     {
@@ -29120,19 +29159,6 @@
         "aliases": ""
     },
     {
-        "id": 5090,
-        "server": "glasgow.social",
-        "room_id": "!PGSlDUYmKdZUGVlirQ:glasgow.social",
-        "name": "Mastodon",
-        "topic": "Glasgow toots from the Fediverse and Matrix users (https://opensource.glasgow.social/matrix/mastodon)",
-        "num_joined_members": 50,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#mastodon:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 5101,
         "server": "glasgow.social",
         "room_id": "!WmXRqIixIqrvlmKjiS:glasgow.social",
@@ -29328,32 +29354,6 @@
         "aliases": ""
     },
     {
-        "id": 5095,
-        "server": "glasgow.social",
-        "room_id": "!xKrHDnhCzGCYHqjxzu:glasgow.social",
-        "name": "Freecycle & Freegle",
-        "topic": "Feeds from https://freecycle.org/town/GlasgowUK and https://www.ilovefreegle.org/explore/glasgow-freeshare",
-        "num_joined_members": 48,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/moFosjMJVbJVMaJoveAdZMwh",
-        "canonical_alias": "#freecycle:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 5112,
-        "server": "glasgow.social",
-        "room_id": "!KjaENjLdWSYtLzDPwy:glasgow.social",
-        "name": "Cue Ball",
-        "topic": "Pool, snooker and billiards players unite",
-        "num_joined_members": 48,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#pool:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 12066,
         "server": "matrix.grin.hu",
         "room_id": "!vLfvBfQBPhnUEGHujC:systemtest.tk",
@@ -29445,6 +29445,19 @@
         "aliases": ""
     },
     {
+        "id": 5098,
+        "server": "glasgow.social",
+        "room_id": "!BZohNVVqfbZmTHTmLH:glasgow.social",
+        "name": "🏸 Real Badminton Gang",
+        "topic": "Smashing cocks!\n\nThis activity is managed on a WhatsApp group; if you'd like to join us then please DM:\n@limemintsalt\n@apaulinggameplay\n@edhe:matrix.org\n",
+        "num_joined_members": 47,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#badminton:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 21109,
         "server": "matrix.birdcat.cafe",
         "room_id": "!ZMfilVssRqbhTFFOvH:matrix.birdcat.cafe",
@@ -29481,6 +29494,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://nope.chat/bHmvRbAfLNjMttmPwSzOitxq",
         "canonical_alias": "#nahisec:nope.chat",
+        "aliases": ""
+    },
+    {
+        "id": 110231,
+        "server": "glasgow.social",
+        "room_id": "!TcNjXDQWcJBQnZtyOf:glasgow.social",
+        "name": "UwU Town",
+        "topic": "Uwu town uwu",
+        "num_joined_members": 47,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#uwu_town:glasgow.social",
         "aliases": ""
     },
     {
@@ -29744,6 +29770,19 @@
         "aliases": ""
     },
     {
+        "id": 110211,
+        "server": "glasgow.social",
+        "room_id": "!NdjGMgYgLruLzyNIcZ:glasgow.social",
+        "name": "Wrestling",
+        "topic": "Wrestling chat and a place to arrange social meetup events",
+        "num_joined_members": 45,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#wrestling:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 113090,
         "server": "nope.chat",
         "room_id": "!pLirCKdxCHvgEnlXyS:nope.chat",
@@ -29819,6 +29858,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://obermui.de/aKvPjAhhiXdGJJdunRutEwHp",
         "canonical_alias": "#woodpeckerci-design:obermui.de",
+        "aliases": ""
+    },
+    {
+        "id": 5100,
+        "server": "glasgow.social",
+        "room_id": "!ZDbyjHeSvYFQXEIusq:glasgow.social",
+        "name": "Peertube Glasgow",
+        "topic": "https://peertube.glasgow.social",
+        "num_joined_members": 44,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#peertube:glasgow.social",
         "aliases": ""
     },
     {
@@ -29991,19 +30043,6 @@
         "aliases": ""
     },
     {
-        "id": 5098,
-        "server": "glasgow.social",
-        "room_id": "!BZohNVVqfbZmTHTmLH:glasgow.social",
-        "name": "🏸 Real Badminton Gang",
-        "topic": "Smashing cocks!\n\nThis activity is managed on a WhatsApp group; if you'd like to join us then please DM:\n@limemintsalt\n@apaulinggameplay\n@edhe:matrix.org\n",
-        "num_joined_members": 43,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#badminton:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 21110,
         "server": "matrix.birdcat.cafe",
         "room_id": "!uvzCQSyULyqXmVOfgh:matrix.birdcat.cafe",
@@ -30134,6 +30173,19 @@
         "aliases": ""
     },
     {
+        "id": 5092,
+        "server": "glasgow.social",
+        "room_id": "!jKkPSguVdhawvzjpbp:glasgow.social",
+        "name": "Stormplay (Scots)",
+        "topic": null,
+        "num_joined_members": 42,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/pnJkNQujEIROrwqDTFCLtrNP",
+        "canonical_alias": "#stormplay-scots:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 5094,
         "server": "glasgow.social",
         "room_id": "!UmOnGgaazFdYPcIjuM:glasgow.social",
@@ -30144,19 +30196,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#vr:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 5100,
-        "server": "glasgow.social",
-        "room_id": "!ZDbyjHeSvYFQXEIusq:glasgow.social",
-        "name": "Peertube Glasgow",
-        "topic": "https://peertube.glasgow.social",
-        "num_joined_members": 42,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#peertube:glasgow.social",
         "aliases": ""
     },
     {
@@ -30446,6 +30485,19 @@
         "aliases": ""
     },
     {
+        "id": 136924,
+        "server": "heizle.net",
+        "room_id": "!Uk0wUZ0Eg_ZzBqc-PPoNe8WGjzCfm5in_aPUDQPXfcE",
+        "name": "Heizle",
+        "topic": "",
+        "num_joined_members": 40,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://heizle.net/QrGqpguHUfuMXoUsBTHkbngd",
+        "canonical_alias": "#root:heizle.net",
+        "aliases": ""
+    },
+    {
         "id": 1823,
         "server": "matrix-federation.matrix.org",
         "room_id": "!TbTRtLjaLrEecHsYwL:matrix.org",
@@ -30521,19 +30573,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#cocamserverrssfeed:nakama.tv",
-        "aliases": ""
-    },
-    {
-        "id": 5092,
-        "server": "glasgow.social",
-        "room_id": "!jKkPSguVdhawvzjpbp:glasgow.social",
-        "name": "Stormplay (Scots)",
-        "topic": null,
-        "num_joined_members": 39,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/pnJkNQujEIROrwqDTFCLtrNP",
-        "canonical_alias": "#stormplay-scots:glasgow.social",
         "aliases": ""
     },
     {
@@ -30615,19 +30654,6 @@
         "aliases": ""
     },
     {
-        "id": 110211,
-        "server": "glasgow.social",
-        "room_id": "!NdjGMgYgLruLzyNIcZ:glasgow.social",
-        "name": "Wrestling",
-        "topic": "Wrestling chat and a place to arrange social meetup events",
-        "num_joined_members": 39,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#wrestling:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 110919,
         "server": "matrix.grin.hu",
         "room_id": "!zcbCncpgsPZlPrudwZ:grin.hu",
@@ -30651,6 +30677,19 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": "#un0rick:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 5104,
+        "server": "glasgow.social",
+        "room_id": "!dfeMcvQWMDYpLCPOIc:glasgow.social",
+        "name": "Podcasts",
+        "topic": "Podcasts from Glasgow - https://wiki.glasgow.social/podcasts",
+        "num_joined_members": 38,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#podcasts:glasgow.social",
         "aliases": ""
     },
     {
@@ -30693,19 +30732,6 @@
         "aliases": ""
     },
     {
-        "id": 110231,
-        "server": "glasgow.social",
-        "room_id": "!TcNjXDQWcJBQnZtyOf:glasgow.social",
-        "name": "UwU Town",
-        "topic": "Uwu town uwu",
-        "num_joined_members": 38,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#uwu_town:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 110463,
         "server": "matrix.100oj.com",
         "room_id": "!CKKBqVOhKxbBxXVTMN:100oj.com",
@@ -30742,6 +30768,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#public:dobro.bar",
+        "aliases": ""
+    },
+    {
+        "id": 136925,
+        "server": "heizle.net",
+        "room_id": "!A8xNUH5dZeMgtxvCec7RsPXLU8l4RXy-GLHTPjaDAN4",
+        "name": "Support",
+        "topic": "Mutual support for questions about Heizle services. Please stay on-topic.",
+        "num_joined_members": 38,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://heizle.net/gdvufPiKrhrFQyaRFiDMXkZo",
+        "canonical_alias": "#support:heizle.net",
         "aliases": ""
     },
     {
@@ -30810,6 +30849,19 @@
         "aliases": ""
     },
     {
+        "id": 2299,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
+        "name": "Foodkoop KrautKOOPf",
+        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
+        "num_joined_members": 37,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
+        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 2438,
         "server": "matrix.netho.tk",
         "room_id": "!fzTsFsxYSfMmWKgBbL:matrix.netho.tk",
@@ -30833,6 +30885,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://computer.surgery/23j58Eezjkpb5hQyTvF4SYXGnG3X4qus",
         "canonical_alias": "#pdx-rust:computer.surgery",
+        "aliases": ""
+    },
+    {
+        "id": 5099,
+        "server": "glasgow.social",
+        "room_id": "!zKcEBnQHlhUiBNXDDF:glasgow.social",
+        "name": "CAH",
+        "topic": "Perpetual Cards Against Humanity",
+        "num_joined_members": 37,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#cah:glasgow.social",
         "aliases": ""
     },
     {
@@ -30940,16 +31005,16 @@
         "aliases": ""
     },
     {
-        "id": 2299,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!WqJLlkQiFCUbexSsbk:gemeinsam.jetzt",
-        "name": "Foodkoop KrautKOOPf",
-        "topic": "Öffentlicher Raum der Foodkoop KrautKOOPf in Graz-Geidorf. Hier findest du mehr Infos & Infotermine: https://krautkoopf.at",
+        "id": 5107,
+        "server": "glasgow.social",
+        "room_id": "!ENYOgVUbIiqLCaucIU:glasgow.social",
+        "name": "Arguments",
+        "topic": "A place for debates, discussions and an eventual argument meetup group",
         "num_joined_members": 36,
         "world_readable": 1,
         "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/FWmAvbAbOrxEvUWzLIwAtipD",
-        "canonical_alias": "#krautkoopf:gemeinsam.jetzt",
+        "avatar_url": null,
+        "canonical_alias": "#arguments:glasgow.social",
         "aliases": ""
     },
     {
@@ -31174,32 +31239,6 @@
         "aliases": ""
     },
     {
-        "id": 5099,
-        "server": "glasgow.social",
-        "room_id": "!zKcEBnQHlhUiBNXDDF:glasgow.social",
-        "name": "CAH",
-        "topic": "Perpetual Cards Against Humanity",
-        "num_joined_members": 34,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#cah:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 5104,
-        "server": "glasgow.social",
-        "room_id": "!dfeMcvQWMDYpLCPOIc:glasgow.social",
-        "name": "Podcasts",
-        "topic": "Podcasts from Glasgow - https://wiki.glasgow.social/podcasts",
-        "num_joined_members": 34,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#podcasts:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 11806,
         "server": "chat.marimoko.biz",
         "room_id": "!PNHOeGyMWsSdDtknIP:chat.marimoko.biz",
@@ -31369,6 +31408,19 @@
         "aliases": ""
     },
     {
+        "id": 5103,
+        "server": "glasgow.social",
+        "room_id": "!IFnSjpFQDYhajqqWwZ:glasgow.social",
+        "name": "Lemmy Glasgow",
+        "topic": "https://lemmy.glasgow.social - A live feed of 196 (and counting) Glasgow blogs",
+        "num_joined_members": 33,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#lemmy:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 11805,
         "server": "chat.marimoko.biz",
         "room_id": "!bxQTyiHVPdoWKtyMCq:chat.marimoko.biz",
@@ -31379,6 +31431,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://chat.marimoko.biz/oFNvfIdMeMnvNfHhzqZQjOQn",
         "canonical_alias": "#extracts:chat.marimoko.biz",
+        "aliases": ""
+    },
+    {
+        "id": 136926,
+        "server": "heizle.net",
+        "room_id": "!ZyYe6O5TEsMZDXTOocz3ULJzbhdd5ZKquKueOKdQhsE",
+        "name": "Announcements",
+        "topic": "Announcements regarding Heizle services. Related discussion can take place in #meta:heizle.net.",
+        "num_joined_members": 33,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://heizle.net/uynLPpiVNpkQoUTSdsJyWYLE",
+        "canonical_alias": "#announcements:heizle.net",
         "aliases": ""
     },
     {
@@ -31418,6 +31483,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.muensterhack.de/YSjeOkscdlSyjhjUOGRsBXzT",
         "canonical_alias": "#mshack24:matrix.muensterhack.de",
+        "aliases": ""
+    },
+    {
+        "id": 5108,
+        "server": "glasgow.social",
+        "room_id": "!AtRgKBTJihAYgDcaiw:glasgow.social",
+        "name": "Pixelfed",
+        "topic": "https://pixelfed.glasgow.social",
+        "num_joined_members": 32,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#pixelfed:glasgow.social",
         "aliases": ""
     },
     {
@@ -31616,16 +31694,16 @@
         "aliases": ""
     },
     {
-        "id": 5107,
+        "id": 5118,
         "server": "glasgow.social",
-        "room_id": "!ENYOgVUbIiqLCaucIU:glasgow.social",
-        "name": "Arguments",
-        "topic": "A place for debates, discussions and an eventual argument meetup group",
+        "room_id": "!EqAXSHlDoCjkiIRSzy:glasgow.social",
+        "name": "Geek Quiz",
+        "topic": "The Ultimate Glasgow Social Geek Quiz",
         "num_joined_members": 31,
         "world_readable": 1,
         "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#arguments:glasgow.social",
+        "avatar_url": "mxc://glasgow.social/fUilgSlpSJDDVzHrgWElPlvf",
+        "canonical_alias": "#quiz:glasgow.social",
         "aliases": ""
     },
     {
@@ -31873,32 +31951,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#images:nakama.tv",
-        "aliases": ""
-    },
-    {
-        "id": 5103,
-        "server": "glasgow.social",
-        "room_id": "!IFnSjpFQDYhajqqWwZ:glasgow.social",
-        "name": "Lemmy Glasgow",
-        "topic": "https://lemmy.glasgow.social - A live feed of 196 (and counting) Glasgow blogs",
-        "num_joined_members": 30,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#lemmy:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 5108,
-        "server": "glasgow.social",
-        "room_id": "!AtRgKBTJihAYgDcaiw:glasgow.social",
-        "name": "Pixelfed",
-        "topic": "https://pixelfed.glasgow.social",
-        "num_joined_members": 30,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#pixelfed:glasgow.social",
         "aliases": ""
     },
     {
@@ -32159,6 +32211,32 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://nope.chat/zVnFFoCoMLZDIJEahcwNqsAN",
         "canonical_alias": "#sovietlinux:nope.chat",
+        "aliases": ""
+    },
+    {
+        "id": 5102,
+        "server": "glasgow.social",
+        "room_id": "!EtCIbquYBLqNhUtldC:glasgow.social",
+        "name": "Countdown",
+        "topic": "Type !start to play countdown!",
+        "num_joined_members": 29,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#countdown:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5110,
+        "server": "glasgow.social",
+        "room_id": "!kUFVYExNsqTfWTyzss:glasgow.social",
+        "name": "IRE/UK MastoAdmin",
+        "topic": "https://docs.google.com/document/d/1KTYrngyGx7NZtBf7JhcLixDFQQD7zupLhNLpBsWzwJA",
+        "num_joined_members": 29,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#mastodonadmins:glasgow.social",
         "aliases": ""
     },
     {
@@ -32435,16 +32513,29 @@
         "aliases": ""
     },
     {
-        "id": 5102,
+        "id": 5105,
         "server": "glasgow.social",
-        "room_id": "!EtCIbquYBLqNhUtldC:glasgow.social",
-        "name": "Countdown",
-        "topic": "Type !start to play countdown!",
+        "room_id": "!QmlxYtOdnisnNgWwaS:glasgow.social",
+        "name": "7 Days to Die",
+        "topic": "Glasgow game server - https://wiki.thegamerclub.co.uk/7_days_to_die",
+        "num_joined_members": 28,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#sevendaystodie:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 15096,
+        "server": "glasgow.social",
+        "room_id": "!SSCuNPskBpTjIWSHNR:glasgow.social",
+        "name": "Feature Table",
+        "topic": "Co-creation of an interactive digital table for gaming and tech displays.",
         "num_joined_members": 28,
         "world_readable": 0,
         "guest_can_join": 0,
         "avatar_url": null,
-        "canonical_alias": "#countdown:glasgow.social",
+        "canonical_alias": "#FeatureTable:glasgow.social",
         "aliases": ""
     },
     {
@@ -32617,29 +32708,16 @@
         "aliases": ""
     },
     {
-        "id": 5105,
+        "id": 5117,
         "server": "glasgow.social",
-        "room_id": "!QmlxYtOdnisnNgWwaS:glasgow.social",
-        "name": "7 Days to Die",
-        "topic": "Glasgow game server - https://wiki.thegamerclub.co.uk/7_days_to_die",
+        "room_id": "!TVkJhpPediZrOQCZmU:glasgow.social",
+        "name": "Meshtastic",
+        "topic": "LoRa / Meshtastic, non-official, community room to discuss and grow the network.",
         "num_joined_members": 27,
-        "world_readable": 1,
+        "world_readable": 0,
         "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#sevendaystodie:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 5118,
-        "server": "glasgow.social",
-        "room_id": "!EqAXSHlDoCjkiIRSzy:glasgow.social",
-        "name": "Geek Quiz",
-        "topic": "The Ultimate Glasgow Social Geek Quiz",
-        "num_joined_members": 27,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/fUilgSlpSJDDVzHrgWElPlvf",
-        "canonical_alias": "#quiz:glasgow.social",
+        "avatar_url": "mxc://glasgow.social/wlECnokQJPfLUpxGRGuvRkAU",
+        "canonical_alias": "#meshtastic:glasgow.social",
         "aliases": ""
     },
     {
@@ -32900,6 +32978,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://nope.chat/gTSkfkZcjyiIShWHYRZbvLzy",
         "canonical_alias": "#cai-community-of-ai:nope.chat",
+        "aliases": ""
+    },
+    {
+        "id": 5116,
+        "server": "glasgow.social",
+        "room_id": "!aUmXacYIPidMNkrQBY:glasgow.social",
+        "name": "Cryptocurrency OTC",
+        "topic": "Encrypted room Discussion for cryptocurrency OTC (over-the-counter).",
+        "num_joined_members": 26,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#cryptocurrency~otc:glasgow.social",
         "aliases": ""
     },
     {
@@ -33215,19 +33306,6 @@
         "aliases": ""
     },
     {
-        "id": 5110,
-        "server": "glasgow.social",
-        "room_id": "!kUFVYExNsqTfWTyzss:glasgow.social",
-        "name": "IRE/UK MastoAdmin",
-        "topic": "https://docs.google.com/document/d/1KTYrngyGx7NZtBf7JhcLixDFQQD7zupLhNLpBsWzwJA",
-        "num_joined_members": 25,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#mastodonadmins:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 11810,
         "server": "chat.marimoko.biz",
         "room_id": "!MzhKDlQXEjYqKHLlmn:chat.marimoko.biz",
@@ -33264,19 +33342,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.calitabby.com/WBqGpRlVOYDGCGiljriwbHSq",
         "canonical_alias": "#codingsimpletons:matrix.calitabby.com",
-        "aliases": ""
-    },
-    {
-        "id": 15096,
-        "server": "glasgow.social",
-        "room_id": "!SSCuNPskBpTjIWSHNR:glasgow.social",
-        "name": "Feature Table",
-        "topic": "Co-creation of an interactive digital table for gaming and tech displays.",
-        "num_joined_members": 25,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#FeatureTable:glasgow.social",
         "aliases": ""
     },
     {
@@ -33342,6 +33407,45 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/vqFMRqcRMyJIRdMvokHuUfWm",
         "canonical_alias": "#nvua_official:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 110230,
+        "server": "glasgow.social",
+        "room_id": "!RCzljszafdezfuRdlQ:glasgow.social",
+        "name": "UFC/MMA",
+        "topic": null,
+        "num_joined_members": 25,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#ufcmma:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 113005,
+        "server": "glasgow.social",
+        "room_id": "!fwpvvHUwVnQdXFzqNG:matrix.org",
+        "name": "cycling glasgow",
+        "topic": null,
+        "num_joined_members": 25,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://matrix.org/xbqPTzzybrMqpvxwCVPEAHHg",
+        "canonical_alias": "#cycling:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 136840,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
+        "name": "CTG Commodore-Treffen Graz",
+        "topic": "READY.",
+        "num_joined_members": 25,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
+        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
@@ -33576,19 +33680,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://qoto.org/qTlHDHxSvQDLFsdFsFjTXDJT",
         "canonical_alias": "#STEM:qoto.org",
-        "aliases": ""
-    },
-    {
-        "id": 5116,
-        "server": "glasgow.social",
-        "room_id": "!aUmXacYIPidMNkrQBY:glasgow.social",
-        "name": "Cryptocurrency OTC",
-        "topic": "Encrypted room Discussion for cryptocurrency OTC (over-the-counter).",
-        "num_joined_members": 24,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#cryptocurrency~otc:glasgow.social",
         "aliases": ""
     },
     {
@@ -33943,16 +34034,29 @@
         "aliases": ""
     },
     {
-        "id": 5117,
+        "id": 5115,
         "server": "glasgow.social",
-        "room_id": "!TVkJhpPediZrOQCZmU:glasgow.social",
-        "name": "Meshtastic",
-        "topic": "LoRa / Meshtastic, non-official, community room to discuss and grow the network.",
+        "room_id": "!QOjxjmYbEBYoAhnUCT:glasgow.social",
+        "name": "Web Comics",
+        "topic": "Daily updates from XKCD, The Oatmeal and others",
+        "num_joined_members": 23,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#webcomics:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 5121,
+        "server": "glasgow.social",
+        "room_id": "!DwLZLHHhiNELzitDPp:glasgow.social",
+        "name": "Scots Wikipedia Editathon - August 2020",
+        "topic": "The official Matrix room for the August 2020 Scots Wikipedia Editathon",
         "num_joined_members": 23,
         "world_readable": 0,
         "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/wlECnokQJPfLUpxGRGuvRkAU",
-        "canonical_alias": "#meshtastic:glasgow.social",
+        "avatar_url": "mxc://ponies.im/c2483bb688ab9e49cae39381ab575d10",
+        "canonical_alias": "#scots-editathon-aug-20:glasgow.social",
         "aliases": ""
     },
     {
@@ -34073,19 +34177,6 @@
         "aliases": ""
     },
     {
-        "id": 110230,
-        "server": "glasgow.social",
-        "room_id": "!RCzljszafdezfuRdlQ:glasgow.social",
-        "name": "UFC/MMA",
-        "topic": null,
-        "num_joined_members": 23,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#ufcmma:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 113797,
         "server": "nope.chat",
         "room_id": "!RYHwpfZEbnhRvSsYvz:nope.chat",
@@ -34096,19 +34187,6 @@
         "guest_can_join": 1,
         "avatar_url": null,
         "canonical_alias": null,
-        "aliases": ""
-    },
-    {
-        "id": 136840,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!9738zW0SLcj9yzMk_afiGTCSlFk441urtr9TA_PJCO0",
-        "name": "CTG Commodore-Treffen Graz",
-        "topic": "CTG$4E=Sa.19.Dez.|17:00|spektral",
-        "num_joined_members": 23,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://matrix.org/pfOjMrvheWCCfoZSskiyCtAF",
-        "canonical_alias": "#ctg:matrix.org",
         "aliases": ""
     },
     {
@@ -34346,19 +34424,6 @@
         "aliases": ""
     },
     {
-        "id": 5115,
-        "server": "glasgow.social",
-        "room_id": "!QOjxjmYbEBYoAhnUCT:glasgow.social",
-        "name": "Web Comics",
-        "topic": "Daily updates from XKCD, The Oatmeal and others",
-        "num_joined_members": 22,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#webcomics:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 6607,
         "server": "nope.chat",
         "room_id": "!RPWeXRsRWHZflNYeow:nope.chat",
@@ -34486,6 +34551,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://matrix.org/kvDqrSYyVCOxSmqLLfgaYwUI",
         "canonical_alias": "#pgo_gov_ua:matrix.org",
+        "aliases": ""
+    },
+    {
+        "id": 123711,
+        "server": "glasgow.social",
+        "room_id": "!JXypdthuMWNdjapdEn:glasgow.social",
+        "name": "Violent Snuggles - aka Pro Wrestling",
+        "topic": "All levels of pro-wrestling chat from AEW to any local promotions (clearly not all are listed). Remember that we love women’s wrestling and also tolerate the guys. Be positive and have fun. ",
+        "num_joined_members": 22,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://glasgow.social/JPJxYvjpzEltsIuqDYgHsjiI",
+        "canonical_alias": "#prowrestling:glasgow.social",
         "aliases": ""
     },
     {
@@ -34954,19 +35032,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.org/sPDsJhjAPahDVecLnusLSjzf",
         "canonical_alias": "#MinSocUA:matrix.org",
-        "aliases": ""
-    },
-    {
-        "id": 113005,
-        "server": "glasgow.social",
-        "room_id": "!fwpvvHUwVnQdXFzqNG:matrix.org",
-        "name": "cycling glasgow",
-        "topic": null,
-        "num_joined_members": 21,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://matrix.org/xbqPTzzybrMqpvxwCVPEAHHg",
-        "canonical_alias": "#cycling:glasgow.social",
         "aliases": ""
     },
     {
@@ -35737,19 +35802,6 @@
         "aliases": ""
     },
     {
-        "id": 5121,
-        "server": "glasgow.social",
-        "room_id": "!DwLZLHHhiNELzitDPp:glasgow.social",
-        "name": "Scots Wikipedia Editathon - August 2020",
-        "topic": "The official Matrix room for the August 2020 Scots Wikipedia Editathon",
-        "num_joined_members": 19,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://ponies.im/c2483bb688ab9e49cae39381ab575d10",
-        "canonical_alias": "#scots-editathon-aug-20:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 8828,
         "server": "matrix-federation.matrix.org",
         "room_id": "!MFnVDUEuKCKgDIpeuT:matrix.org",
@@ -35828,19 +35880,6 @@
         "aliases": ""
     },
     {
-        "id": 110229,
-        "server": "glasgow.social",
-        "room_id": "!fFkfPAdBuSbEoMmKoq:glasgow.social",
-        "name": "Shell accounts",
-        "topic": "Public shell account server for the Glasgow community, https://opensource.glasgow.social/shell_accounts",
-        "num_joined_members": 19,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#shellaccounts:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 110470,
         "server": "matrix.100oj.com",
         "room_id": "!SyniqKsXCFWcnLHQiF:100oj.com",
@@ -35851,19 +35890,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://100oj.com/yxfoTYQAPiQFksEFssowtRtq",
         "canonical_alias": "#arknights:100oj.com",
-        "aliases": ""
-    },
-    {
-        "id": 123711,
-        "server": "glasgow.social",
-        "room_id": "!JXypdthuMWNdjapdEn:glasgow.social",
-        "name": "Violent Snuggles - aka Pro Wrestling",
-        "topic": "All levels of pro-wrestling chat from AEW to any local promotions (clearly not all are listed). Remember that we love women’s wrestling and also tolerate the guys. Be positive and have fun. ",
-        "num_joined_members": 19,
-        "world_readable": 0,
-        "guest_can_join": 1,
-        "avatar_url": "mxc://glasgow.social/JPJxYvjpzEltsIuqDYgHsjiI",
-        "canonical_alias": "#prowrestling:glasgow.social",
         "aliases": ""
     },
     {
@@ -36244,6 +36270,19 @@
         "aliases": ""
     },
     {
+        "id": 110229,
+        "server": "glasgow.social",
+        "room_id": "!fFkfPAdBuSbEoMmKoq:glasgow.social",
+        "name": "Shell accounts",
+        "topic": "Public shell account server for the Glasgow community, https://opensource.glasgow.social/shell_accounts",
+        "num_joined_members": 18,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#shellaccounts:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 111809,
         "server": "nope.chat",
         "room_id": "!edKxFPJXlQUrjIIaGW:nope.chat",
@@ -36530,19 +36569,6 @@
         "aliases": ""
     },
     {
-        "id": 5120,
-        "server": "glasgow.social",
-        "room_id": "!QdIxgiBPuTIBVvnAhX:glasgow.social",
-        "name": "Gemini-PHP",
-        "topic": "Gemini server written in PHP (gemini://glasgow.social) https://opensource.glasgow.social/gemini-php",
-        "num_joined_members": 17,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#gemini-php:glasgow.social",
-        "aliases": ""
-    },
-    {
         "id": 8848,
         "server": "matrix-federation.matrix.org",
         "room_id": "!zfjZwjsYymLBgapJZN:matrix.org",
@@ -36722,6 +36748,19 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#worldcon:glasgow.social",
+        "aliases": ""
+    },
+    {
+        "id": 127745,
+        "server": "glasgow.social",
+        "room_id": "!NvsxbOrWgEolBjIANh:glasgow.social",
+        "name": "THE YAREF PARTY",
+        "topic": "THE YAREF PARTY",
+        "num_joined_members": 17,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://glasgow.social/ttnePSaERPTjJNDkLaSbhUnK",
+        "canonical_alias": "#yarefparty:glasgow.social",
         "aliases": ""
     },
     {
@@ -37076,16 +37115,16 @@
         "aliases": ""
     },
     {
-        "id": 5114,
+        "id": 5120,
         "server": "glasgow.social",
-        "room_id": "!ngEYtyKkHfqtIODybY:glasgow.social",
-        "name": "Reddit-Live",
-        "topic": "Firehose mode: All comments from every thread in https://www.reddit.com/r/glasgow",
+        "room_id": "!QdIxgiBPuTIBVvnAhX:glasgow.social",
+        "name": "Gemini-PHP",
+        "topic": "Gemini server written in PHP (gemini://glasgow.social) https://opensource.glasgow.social/gemini-php",
         "num_joined_members": 16,
         "world_readable": 0,
         "guest_can_join": 0,
         "avatar_url": null,
-        "canonical_alias": "#reddit-live:glasgow.social",
+        "canonical_alias": "#gemini-php:glasgow.social",
         "aliases": ""
     },
     {
@@ -37216,19 +37255,6 @@
         "guest_can_join": 0,
         "avatar_url": null,
         "canonical_alias": "#furries:riot.firechicken.net",
-        "aliases": ""
-    },
-    {
-        "id": 127745,
-        "server": "glasgow.social",
-        "room_id": "!NvsxbOrWgEolBjIANh:glasgow.social",
-        "name": "THE YAREF PARTY",
-        "topic": "THE YAREF PARTY",
-        "num_joined_members": 16,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://glasgow.social/ttnePSaERPTjJNDkLaSbhUnK",
-        "canonical_alias": "#yarefparty:glasgow.social",
         "aliases": ""
     },
     {
@@ -37583,6 +37609,19 @@
         "aliases": ""
     },
     {
+        "id": 5114,
+        "server": "glasgow.social",
+        "room_id": "!ngEYtyKkHfqtIODybY:glasgow.social",
+        "name": "Reddit-Live",
+        "topic": "Firehose mode: All comments from every thread in https://www.reddit.com/r/glasgow",
+        "num_joined_members": 15,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#reddit-live:glasgow.social",
+        "aliases": ""
+    },
+    {
         "id": 6628,
         "server": "nope.chat",
         "room_id": "!ItwLFyCLPnAqGzMkZR:nope.chat",
@@ -37892,6 +37931,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.luanti.ru/NMTOxpCUhvyQUJRxnOVFPWAN",
         "canonical_alias": "#retroit:matrix.luanti.ru",
+        "aliases": ""
+    },
+    {
+        "id": 134006,
+        "server": "glasgow.social",
+        "room_id": "!PPHpxMmQEgpqSwVNxB:glasgow.social",
+        "name": "ebooks",
+        "topic": "Arrr.. books - https://vi.annas-archive.org",
+        "num_joined_members": 15,
+        "world_readable": 0,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#ebooks:glasgow.social",
         "aliases": ""
     },
     {
@@ -39218,19 +39270,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://thedreamer.nl/TWndbKhbivoKEEANiyNMzLOE",
         "canonical_alias": "#td_linux:thedreamer.nl",
-        "aliases": ""
-    },
-    {
-        "id": 134006,
-        "server": "glasgow.social",
-        "room_id": "!PPHpxMmQEgpqSwVNxB:glasgow.social",
-        "name": "ebooks",
-        "topic": "Arrr.. books - https://vi.annas-archive.org",
-        "num_joined_members": 13,
-        "world_readable": 0,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#ebooks:glasgow.social",
         "aliases": ""
     },
     {
@@ -40963,6 +41002,19 @@
         "aliases": ""
     },
     {
+        "id": 111843,
+        "server": "matrix.gemeinsam.jetzt",
+        "room_id": "!dxlQqByFQzdnFqygeu:gemeinsam.jetzt",
+        "name": "KostNix-Laden EggenLend",
+        "topic": "Der KostNix-Laden EggenLend ist ein Nachbarschaftsprojekt der Stadtteilarbeit EggenLend und wird von Ehrenamtlichen betreut.\n\nShare Community - bringen und nehmen, teilen und tauschen im solidarischen Sinne für alle offen!",
+        "num_joined_members": 11,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": "mxc://gemeinsam.jetzt/yWHvYGVseiqrVSturmUjEepQ",
+        "canonical_alias": "#kostnixladen-eggenlend:gemeinsam.jetzt",
+        "aliases": ""
+    },
+    {
         "id": 115641,
         "server": "matrix.grin.hu",
         "room_id": "!scrFZhlmTwIBXpMZqq:grin.hu",
@@ -41025,6 +41077,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://frens.io/thmoUgnSsiMZsUYMBnCQUMtg",
         "canonical_alias": "#startups:frens.io",
+        "aliases": ""
+    },
+    {
+        "id": 136930,
+        "server": "heizle.net",
+        "room_id": "!ylTfOe4UidxGcIPdcjyWeubI-kqqmFUVqnVK_e3SO0g",
+        "name": "M910Q IRC",
+        "topic": null,
+        "num_joined_members": 11,
+        "world_readable": 0,
+        "guest_can_join": 1,
+        "avatar_url": "mxc://yorgis.net/rJnNuyAoKlYjnLidcJBINcyb",
+        "canonical_alias": "#m910q-irc:yorgis.net",
         "aliases": ""
     },
     {
@@ -42130,19 +42195,6 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://grin.hu/pPUAggrPFdElnKHEMIwbZVDf",
         "canonical_alias": "#offtopic:grin.hu",
-        "aliases": ""
-    },
-    {
-        "id": 111843,
-        "server": "matrix.gemeinsam.jetzt",
-        "room_id": "!dxlQqByFQzdnFqygeu:gemeinsam.jetzt",
-        "name": "KostNix-Laden EggenLend",
-        "topic": "Der KostNix-Laden EggenLend ist ein Nachbarschaftsprojekt der Stadtteilarbeit EggenLend und wird von Ehrenamtlichen betreut.\n\nShare Community - bringen und nehmen, teilen und tauschen im solidarischen Sinne für alle offen!",
-        "num_joined_members": 10,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": "mxc://gemeinsam.jetzt/yWHvYGVseiqrVSturmUjEepQ",
-        "canonical_alias": "#kostnixladen-eggenlend:gemeinsam.jetzt",
         "aliases": ""
     },
     {
@@ -43820,6 +43872,19 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://thedreamer.nl/jTuNITwIRCLAXtznGBNfTHjV",
         "canonical_alias": "#td_minecraft:thedreamer.nl",
+        "aliases": ""
+    },
+    {
+        "id": 134011,
+        "server": "glasgow.social",
+        "room_id": "!eHwpvzTigqWFpEyKRl:glasgow.social",
+        "name": "TestServerMake",
+        "topic": "test",
+        "num_joined_members": 9,
+        "world_readable": 1,
+        "guest_can_join": 1,
+        "avatar_url": null,
+        "canonical_alias": "#testservermake:glasgow.social",
         "aliases": ""
     },
     {
@@ -46121,32 +46186,6 @@
         "guest_can_join": 0,
         "avatar_url": "mxc://thedreamer.nl/koEmdeOMAuslYugnWARaUTUJ",
         "canonical_alias": "#thedreamer_nl:thedreamer.nl",
-        "aliases": ""
-    },
-    {
-        "id": 134011,
-        "server": "glasgow.social",
-        "room_id": "!eHwpvzTigqWFpEyKRl:glasgow.social",
-        "name": "TestServerMake",
-        "topic": "test",
-        "num_joined_members": 8,
-        "world_readable": 1,
-        "guest_can_join": 1,
-        "avatar_url": null,
-        "canonical_alias": "#testservermake:glasgow.social",
-        "aliases": ""
-    },
-    {
-        "id": 134012,
-        "server": "glasgow.social",
-        "room_id": "!pdoOvOnfjUDQgfnRBV:glasgow.social",
-        "name": "General Chat",
-        "topic": null,
-        "num_joined_members": 8,
-        "world_readable": 1,
-        "guest_can_join": 0,
-        "avatar_url": null,
-        "canonical_alias": "#General-UDMC:glasgow.social",
         "aliases": ""
     },
     {
@@ -48916,6 +48955,19 @@
         "guest_can_join": 1,
         "avatar_url": "mxc://matrix.luanti.ru/drOBAPrFFpJqvXSrJFhUjIwV",
         "canonical_alias": "#phiplandrealm:matrix.luanti.ru",
+        "aliases": ""
+    },
+    {
+        "id": 134012,
+        "server": "glasgow.social",
+        "room_id": "!pdoOvOnfjUDQgfnRBV:glasgow.social",
+        "name": "General Chat",
+        "topic": null,
+        "num_joined_members": 7,
+        "world_readable": 1,
+        "guest_can_join": 0,
+        "avatar_url": null,
+        "canonical_alias": "#General-UDMC:glasgow.social",
         "aliases": ""
     },
     {
